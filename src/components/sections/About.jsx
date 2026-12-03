@@ -47,7 +47,7 @@ export default function About({ onHoverSound }) {
             <div className="relative z-10 w-48 h-48 sm:w-56 sm:h-56 rounded-full overflow-hidden p-1.5 bg-gradient-to-tr from-cyan-400 via-indigo-500 to-purple-500 shadow-2xl shadow-cyan-500/30">
               <div className="w-full h-full rounded-full bg-[#050816] relative overflow-hidden group">
                 <img
-                  src="/assets/shalini_executive.jpg"
+                  src="/assets/shalini-profile.png"
                   alt="Thummanapally Shalini - Junior Java Developer"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
                 />
